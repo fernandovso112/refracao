@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Refração (Lei de Snell)",
+  "description": "Um simulador educacional interativo de alta precisão para o estudo da refração da luz, reflexão interna total e leis de Snell-Descartes.",
+  "requestFramePermissions": []
+}
